@@ -11,7 +11,99 @@
 </head>
 
 <body>
-    <button type="button" class="btn btn-outline-primary">Primary</button>
+    
+    <div class="container">
+        <h1 class="text-center mt-5">Bootstrape Hoşgeldin</h1>
+        <p class="lead text-center">Örnek Satır.</p>
+        <button class="btn btn-primary btn-lg d-block mx-auto">Tıkla!</button>
+    </div>
+
+    <!--Layout Çalışma mantığı-->
+    <!--container ve container-fluid kullanımı-->
+    <!--container: Ekran boyutuna göre genişleyen, ortalanmış sabit genişlikte bir kapsayıcıdır.
+    container-fluid: Ekran boyutuna göre tam genişlikte olan bir kapsayıcıdır.
+    continer kullanımı ile içerik ekranın ortasında sabit genişlikte gösterilir.
+    container-md kullanımı ile içerik ekranın ortasında orta genişlikte gösterilir.
+    container-fluid kullanımı ile içerik ekranın tamamını kaplar.
+    container-sm, container-lg, container-xl, container-xxl kullanımları ile içerik ekranın ortasında farklı genişliklerde gösterilir.-->
+    <div class="container-fluid">
+        <div class="bg-info text-white text-center p-3">container-fluid kullanımı ile tam genişlikte bir kapsayıcı.</div>
+        
+    </div>
+    <div class="container mt-3">
+        <div class="bg-warning text-white text-center p-3">container kullanımı ile sabit genişlikte bir kapsayıcı.</div>
+    </div>
+    
+    
+
+
+    <!--Grid Çalışma Mantığı-->
+    <!--.row ve .col-md-4 kullanımı
+    Grid sistemi 12 sütun üzerine kuruludur. .col-md-4 kullanımı ile 3 eşit sütun oluşturulabilir.
+    4+4+4=12
+    3 eşit sütun oluşturmak için .col-md-4 kullanılır.
+    2 eşit sütun oluşturmak için .col-md-6 kullanılır.
+    4 eşit sütun oluşturmak için .col-md-3 kullanılır.
+    1 sütun oluşturmak için .col-md-12 kullanılır.
+BUNLA BAŞLA    -->
+
+
+    <div class="container">
+  <div class="row bg-warning" style="height: 150px;">
+    <div class="col-sm bg-primary text-white">
+      One of three columns
+    </div>
+    <div class="col-sm bg-danger text-white">
+      One of three columns
+    </div>
+    <div class="col-sm bg-success text-white">
+      One of three columns
+    </div>
+  </div>
+</div>
+
+<!--ALIGNMENT kullanımı-->
+
+  
+<div class="container">
+  <div class="row align-items-start">
+    <div class="col">
+      One of three columns
+    </div>
+    <div class="col">
+      One of three columns
+    </div>
+    <div class="col">
+      One of three columns
+    </div>
+  </div>
+  <div class="row align-items-center">
+    <div class="col">
+      One of three columns
+    </div>
+    <div class="col">
+      One of three columns
+    </div>
+    <div class="col">
+      One of three columns
+    </div>
+  </div>
+  <div class="row align-items-end">
+    <div class="col">
+      One of three columns
+    </div>
+    <div class="col">
+      One of three columns
+    </div>
+    <div class="col">
+      One of three columns
+    </div>
+  </div>
+</div>
+
+
+
+
 
 
 
@@ -20,6 +112,19 @@
 
     
 
+
+
+
+
+
+
+
+
+
+
+
+
+   <!-- Bootstrap JS Include-->
 
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
         integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
