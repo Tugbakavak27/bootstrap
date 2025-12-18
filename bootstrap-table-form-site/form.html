@@ -11,8 +11,93 @@
 
 <body>
 
+    <!-- Formlar -->
+   
+    <div class="container mt-3"> 
+        <h2>İletişim Formu</h2>
+    <p>Lütfen Aşağıdaki Formu Doldurunuz:</p>
+    
+   <div class="row">
 
+    <div class="col">
 
+     <form>
+        <div class="form-group">
+    <label for="isim">Adınız</label>
+    <input type="text" class="form-control" id="isimInput" aria-describedby="isimHelp">
+    <small id="isimHelp" class="form-text text-muted">Bu alan zorunludur.</small>
+  </div> 
+  </div>
+    <div class="col">
+
+     <form>
+        <div class="form-group">
+    <label for="Soyisim">Soyadın</label>
+    <input type="text" class="form-control" id="SoyisimInput" aria-describedby="SoyisimHelp">
+    <small id="SoyisimHelp" class="form-text text-muted">Bu alan zorunludur.</small>
+  </div> 
+  </div></div>
+  <div class="form-group">
+    <label for="sifre">Şifrenizi Giriniz</label>
+    <input type="password" class="form-control" id="sifre">
+  </div>
+   <div class="form-group">
+    <label for="email">Email adres</label>
+    <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+    <small id="emailHelp" class="form-text text-muted">Bu alan zorunludur.</small>
+  </div>
+    <div class="form-group">
+    <label for="sehir">Şehir Seçiniz</label>
+    <select class="form-control" id="sehir">
+      <option>İstanbul</option>
+      <option>Ankara</option>
+      <option>İzmir</option>
+      <option>Bursa</option>
+      <option>Antalya</option>
+    </select>
+    <form>
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="check1">
+  <label class="form-check-label" for="check1">
+    Beni Hatırla
+  </label>
+</div>
+  <div class="form-group">
+    <label for="file">Resminizi Seçiniz</label>
+    <input type="file" class="form-control-file" id="File">
+  </div>
+<h4>Cinsiyetinizi Belirtiniz</h4>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="exampleRadios" id="exampleRadios1" value="option1" checked>
+  <label class="form-check-label" for="exampleRadios1">
+    Kadın
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="exampleRadios" id="exampleRadios2" value="option2">
+  <label class="form-check-label" for="exampleRadios2">
+    Erkek
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="exampleRadios" id="exampleRadios3" value="option3" disabled>
+  <label class="form-check-label" for="exampleRadios3">
+    Belirtmek İstemiyorum
+  </label>
+</div>
+</form>
+  </div>
+  <div class="row">
+    <div class="col">
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+    </div>
+    <div class="col">
+    <button type="reset" class="btn btn-danger">Temizle</button>
+    </div>
+  </div>
+     </form>
+ </div>
+    <hr>
 
 
 
