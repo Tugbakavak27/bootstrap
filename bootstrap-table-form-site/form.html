@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim Formu</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+</head>
+
+<body>
+      <!-- Navbar -->
+    <div class="container-fluid">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <!-- Just an image -->
+<nav class="navbar navbar-light bg-light">
+  <a class="navbar-brand" href="index.html">
+    <img src="resimler/logo.png" width="40" height="40" alt="">
+  </a>
+</nav>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" style="color:#fff;" href="index.html">Anasayfa</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" style="color:#fff;" href="table.html">Hakkımızda</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" style="color:#fff;" href="form.html">İletişim</a>
+      </li>
+            <li class="nav-item dropdown" style="color: rgb(141, 140, 142);">
+        <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-expanded="false">
+          DERSLERİMİZ
+        </a>
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="#">Web Teknolojileri</a>
+          <a class="dropdown-item" href="#">Grafik Animasyon</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</nav>
+</div>
+
+
+    <!-- Formlar -->
+   
+    <div class="container mt-3"> 
+        <h2>İletişim Formu</h2>
+    <p>Lütfen Aşağıdaki Formu Doldurunuz:</p>
+    
+   <div class="row">
+
+    <div class="col">
+
+     <form>
+        <div class="form-group">
+    <label for="isim">Adınız</label>
+    <input type="text" class="form-control" id="isimInput" aria-describedby="isimHelp">
+    <small id="isimHelp" class="form-text text-muted">Bu alan zorunludur.</small>
+  </div> 
+  </div>
+    <div class="col">
+
+     <form>
+        <div class="form-group">
+    <label for="Soyisim">Soyadın</label>
+    <input type="text" class="form-control" id="SoyisimInput" aria-describedby="SoyisimHelp">
+    <small id="SoyisimHelp" class="form-text text-muted">Bu alan zorunludur.</small>
+  </div> 
+  </div></div>
+  <div class="form-group">
+    <label for="sifre">Şifrenizi Giriniz</label>
+    <input type="password" class="form-control" id="sifre">
+  </div>
+   <div class="form-group">
+    <label for="email">Email adres</label>
+    <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+    <small id="emailHelp" class="form-text text-muted">Bu alan zorunludur.</small>
+  </div>
+    <div class="form-group">
+    <label for="sehir">Şehir Seçiniz</label>
+    <select class="form-control" id="sehir">
+      <option>İstanbul</option>
+      <option>Ankara</option>
+      <option>İzmir</option>
+      <option>Bursa</option>
+      <option>Antalya</option>
+    </select>
+    <form>
+<div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="check1">
+  <label class="form-check-label" for="check1">
+    Beni Hatırla
+  </label>
+</div>
+  <div class="form-group">
+    <label for="file">Resminizi Seçiniz</label>
+    <input type="file" class="form-control-file" id="File">
+  </div>
+<h4>Cinsiyetinizi Belirtiniz</h4>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="exampleRadios" id="exampleRadios1" value="option1" checked>
+  <label class="form-check-label" for="exampleRadios1">
+    Kadın
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="exampleRadios" id="exampleRadios2" value="option2">
+  <label class="form-check-label" for="exampleRadios2">
+    Erkek
+  </label>
+</div>
+<div class="form-check">
+  <input class="form-check-input" type="radio" name="exampleRadios" id="exampleRadios3" value="option3" disabled>
+  <label class="form-check-label" for="exampleRadios3">
+    Belirtmek İstemiyorum
+  </label>
+</div>
+</form>
+  </div>
+  <div class="row">
+    <div class="col">
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+    </div>
+    <div class="col">
+    <button type="reset" class="btn btn-danger">Temizle</button>
+    </div>
+  </div>
+     </form>
+ </div>
+    <hr>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"
+        integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
